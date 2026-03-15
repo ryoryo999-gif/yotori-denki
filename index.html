@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヨトリ電気管理技術者事務所 | 高圧電気保安の外部委託なら安心・確実なサポート</title>
+    <meta name="description" content="ヨトリ電気管理技術者事務所は、第三種電気主任技術者による高圧電気保安管理サービスを提供。法令点検、緊急対応、省エネ診断まで、中小企業の電気設備を安全・確実にサポートします。">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #fff;
+        }
+
+        /* ヘッダー */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* ヒーローセクション */
+        .hero {
+            margin-top: 70px;
+            background: linear-gradient(135deg, rgba(30,60,114,0.95) 0%, rgba(42,82,152,0.95) 100%),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%231e3c72" width="1200" height="600"/><path fill="%232a5298" opacity="0.3" d="M0,300 Q300,200 600,300 T1200,300 L1200,600 L0,600 Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero .tagline {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 1rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,53,0.3);
+        }
+
+        .cta-button:hover {
+            background: #ff5520;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,107,53,0.4);
+        }
+
+        /* コンテナ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        /* セクション */
+        .section {
+            margin-bottom: 5rem;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            border-left: 5px solid #ff6b35;
+            padding-left: 1rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        /* 特徴カード */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid #ff6b35;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.4rem;
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        /* サービス一覧 */
+        .services-list {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .service-item {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #2a5298;
+        }
+
+        .service-item h3 {
+            color: #1e3c72;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-item ul {
+            margin-left: 1.5rem;
+            color: #555;
+        }
+
+        .service-item li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* 強み */
+        .strengths {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 3rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+        }
+
+        .strength-item {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .strength-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .strength-item h3 {
+            color: #ff6b35;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* 事務所概要 */
+        .profile {
+            background: white;
+            border-radius: 10px;
+            padding: 3rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .profile-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+        }
+
+        .profile-table th,
+        .profile-table td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .profile-table th {
+            background: #1e3c72;
+            color: white;
+            font-weight: 600;
+            width: 30%;
+        }
+
+        .profile-table tr:last-child td,
+        .profile-table tr:last-child th {
+            border-bottom: none;
+        }
+
+        /* お問い合わせセクション */
+        .contact-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .contact-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            font-size: 1.1rem;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        /* フッター */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* レスポンシブ */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .profile-table th,
+            .profile-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .profile-table th {
+                background: #2a5298;
+                padding: 0.8rem;
+            }
+        }
+
+        /* アニメーション */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* バッジ */
+        .badge {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header>
+        <div class="header-content">
+            <div class="logo">ヨトリ電気管理技術者事務所</div>
+            <nav>
+                <ul>
+                    <li><a href="#services">業務内容</a></li>
+                    <li><a href="#about">事務所概要</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+        <div class="fade-in-up">
+            <h1>ヨトリ電気管理技術者事務所</h1>
+            <p class="subtitle">高圧電気保安の外部委託なら、安心・確実なサポートをお約束</p>
+            <p class="tagline">第三種電気主任技術者による専門的な電気保安管理サービス</p>
+            <a href="#contact" class="cta-button">お問い合わせはこちら</a>
+        </div>
+    </section>
+
+    <!-- メインコンテンツ -->
+    <div class="container">
+        <!-- ご挨拶 -->
+        <section class="section">
+            <h2 class="section-title">ご挨拶</h2>
+            <p>
+                中小企業の経営者様、総務ご担当者様、日々の事業運営お疲れ様です。
+                重要な業務に加えて、法律で定められた自家用電気工作物の保安管理にも気を配られ、
+                そのご尽力に心より敬意を表します。
+            </p>
+            <br>
+            <p>電気保安体制について、このようにお感じになることはございませんか？</p>
+            <ul style="margin: 2rem 0 2rem 2rem; color: #555;">
+                <li style="margin-bottom: 0.8rem;">「毎月の管理コスト、もう少し抑えられないだろうか…？」</li>
+                <li style="margin-bottom: 0.8rem;">「点検以外にも、無理、無駄のない設備の改善提案が欲しい…」</li>
+                <li style="margin-bottom: 0.8rem;">「トラブル時の対応や、細かい相談に柔軟に対応してほしい…」</li>
+            </ul>
+            <p>
+                もし、こうした思いが少しでもあるようでしたら、ぜひ一度、私の話をお聞きいただけないでしょうか。
+            </p>
+            <br>
+            <p>
+                私は<strong>国家資格「第三種電気主任技術者」を保有し、産業保安監督部に実務経歴を認められた
+                外部委託の電気主任技術者</strong>です。法令遵守を徹底し、皆様の大切な電気設備の安全確保を使命としております。
+            </p>
+        </section>
+
+        <!-- 特徴 -->
+        <section class="section">
+            <h2 class="section-title">選ばれる3つの理由</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>確かな専門性</h3>
+                    <p>第三種電気主任技術者の国家資格を保有。法令に基づいた確実な保安管理を実施し、電気事故の未然防止と安定供給をサポートします。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>迅速・柔軟な対応</h3>
+                    <p>個人事業ならではの機動力で、お客様のご要望に迅速かつ柔軟に対応。緊急時も即座に駆けつけ、的確なサポートを提供します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>適正価格のサービス</h3>
+                    <p>大規模組織の運営コストを削減し、質の高い専門サービスを適正価格でご提供。中小企業様のコスト効率化に貢献します。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 業務内容 -->
+        <section class="section" id="services">
+            <h2 class="section-title">業務内容</h2>
+            <p class="section-subtitle">
+                外部委託の電気主任技術者として、法人・事業者様が所有・管理されている
+                <strong>自家用電気工作物（高圧受電設備）の保安管理</strong>を責任もって担当いたします。
+            </p>
+
+            <div class="services-list">
+                <div class="service-item">
+                    <h3>📋 月次点検（法令点検）</h3>
+                    <p>
+                        毎月お客様の設備を訪問し、運転中の電気設備の状況を目視や測定器を用いて点検します。
+                        <strong>設備の異常や劣化の早期発見</strong>に不可欠な、法令で定められた基本点検です。
+                    </p>
+                    <ul>
+                        <li>電圧・電流・電力の測定</li>
+                        <li>温度・異音・異臭の確認</li>
+                        <li>運転状態の総合的な確認</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <h3>🔧 年次点検（法令点検）</h3>
+                    <p>
+                        年に一度、原則として設備を停電させ、月次点検では確認できない機器内部の詳細点検を実施。
+                        設備の<strong>健全性を総合的に評価</strong>し、計画的な維持管理に繋げます。
+                    </p>
+                    <ul>
+                        <li>機器内部の詳細点検・清掃</li>
+                        <li>絶縁抵抗測定</li>
+                        <li>接地抵抗測定</li>
+                        <li>各種測定試験の実施</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <h3>🔬 保護継電器試験（リレー試験）</h3>
+                    <p>
+                        万が一の電気事故発生時に、事故回路を迅速かつ確実に遮断するための
+                        「保護継電器」が正確に動作するかを試験・検証。
+                        <strong>波及事故を防ぎ、被害を最小限に抑える</strong>ための重要な試験です。
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>🛡️ 絶縁性能に関する測定・試験</h3>
+                    <p>
+                        設備の絶縁劣化による<strong>漏電や感電事故を防ぐ</strong>ため、
+                        定期的な絶縁抵抗測定を実施。必要に応じて絶縁耐圧試験を行い、絶縁性能を確認します。
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>✅ 竣工試験・検査</h3>
+                    <p>
+                        電気設備の新設、増設、または大規模な改修工事が完了した後、
+                        <strong>安全に運転を開始できるか</strong>を、関連法規に基づき厳格に試験・検査します。
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>💡 省エネ診断・コンサルティング</h3>
+                    <p>
+                        お客様の電気使用状況を計測・分析し、<strong>エネルギーの無駄を発見</strong>。
+                        具体的な省エネ対策や運用改善をご提案し、電気料金のコスト削減をサポートします。
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>🚨 緊急時対応・トラブルシューティング</h3>
+                    <p>
+                        <strong>漏電、停電、設備故障といった電気トラブル</strong>発生時には、
+                        ご連絡に基づき迅速に状況を確認し、原因究明、応急処置、復旧に向けた的確なサポートを行います。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 私ならではの強み -->
+        <section class="section">
+            <h2 class="section-title">ヨトリ電気管理技術者ならではの強み</h2>
+            <div class="strengths">
+                <div class="strength-item">
+                    <span class="badge">特長 1</span>
+                    <h3>豊富な実務経験に基づく総合的なサポート</h3>
+                    <p>
+                        電気設備の保安管理だけでなく、設備全体の運用・保守に関する幅広い知識と経験を活かし、
+                        より深く、より広く、お客様の状況を理解した最適なご提案をいたします。
+                    </p>
+                </div>
+
+                <div class="strength-item">
+                    <span class="badge">特長 2</span>
+                    <h3>的確なトラブルシューティングと再発防止</h3>
+                    <p>
+                        多角的な視点での原因究明により、表面的な対処だけでなく、
+                        根本原因の解決と再発防止策をご提案。長期的な設備の安定稼働をサポートします。
+                    </p>
+                </div>
+
+                <div class="strength-item">
+                    <span class="badge">特長 3</span>
+                    <h3>実現可能で効果的な改善提案</h3>
+                    <p>
+                        現場の実情を踏まえた、実現可能で費用対効果の高い改善策をご提案。
+                        理想論ではなく、お客様にとって本当に価値のあるソリューションを提供します。
+                    </p>
+                </div>
+
+                <div class="strength-item">
+                    <span class="badge">特長 4</span>
+                    <h3>個人事業ならではのコスト効率</h3>
+                    <p>
+                        大規模組織の維持費や広告費などが価格に反映されておらず、
+                        <strong>質の高い専門サービスを、適正でご納得いただける費用</strong>でご提供できる体制を整えています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 事務所概要 -->
+        <section class="section" id="about">
+            <h2 class="section-title">事務所概要</h2>
+            <div class="profile">
+                <table class="profile-table">
+                    <tr>
+                        <th>事務所名</th>
+                        <td>ヨトリ電気管理技術者事務所</td>
+                    </tr>
+                    <tr>
+                        <th>代表者</th>
+                        <td>依頼　太郎（ヨトリ　タロウ）</td>
+                    </tr>
+                    <tr>
+                        <th>所在地</th>
+                        <td>〒000-0000<br>○○県○○市○○町0-0-0</td>
+                    </tr>
+                    <tr>
+                        <th>事業内容</th>
+                        <td>自家用電気工作物の保安管理業務<br>電気設備の点検・試験・診断<br>省エネルギーコンサルティング</td>
+                    </tr>
+                    <tr>
+                        <th>主要資格</th>
+                        <td>
+                            <strong>第三種電気主任技術者</strong><br>
+                            第一種電気工事士<br>
+                            消防設備士（甲種）<br>
+                            エネルギー管理士
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>対応エリア</th>
+                        <td>○○県全域及び近隣地域<br>※詳細はお問い合わせください</td>
+                    </tr>
+                    <tr>
+                        <th>営業時間</th>
+                        <td>平日 9:00～18:00<br>※緊急時は時間外も対応いたします</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- お問い合わせ -->
+        <section class="section" id="contact">
+            <div class="contact-section">
+                <h2>お問い合わせ</h2>
+                <p>電気設備の保安管理に関するご相談、お見積りのご依頼など、お気軽にお問い合わせください。</p>
+                <p style="font-size: 1rem; opacity: 0.9;">
+                    現在の保安管理に関するお悩みやご要望、あるいは単純な疑問点でも結構です。<br>
+                    貴社にとって最善の策は何か、共に考えさせていただければ幸いです。
+                </p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>📞 電話</strong>
+                        <a href="tel:0120000000" style="color: white; text-decoration: none;">0120-000-000</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>📧 メール</strong>
+                        <a href="/cdn-cgi/l/email-protection#bed7d0d8d1fec7d1cad1ccd793dadbd0d5d790ddd1d3" style="color: white; text-decoration: none;"><span class="__cf_email__" data-cfemail="563f383039162f392239243f7b3233383d3f7835393b">[email&#160;protected]</span></a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>⏰ 受付時間</strong>
+                        平日 9:00～18:00
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <a href="/cdn-cgi/l/email-protection#e48d8a828ba49d8b908b968dc980818a8f8dca878b89" class="cta-button">メールでお問い合わせ</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- フッター -->
+    <footer>
+        <p>&copy; 2025 ヨトリ電気管理技術者事務所. All Rights Reserved.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">
+            高圧電気保安管理 | 電気主任技術者 | 自家用電気工作物
+        </p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // スムーススクロール
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // スクロールでヘッダー背景変更
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if 

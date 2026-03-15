@@ -1,0 +1,20 @@
+{
+  "name": "yotori-denki-website",
+  "version": "1.0.0",
+  "description": "ヨトリ電気管理技術者事務所 公式ウェブサイト",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "電気管理",
+    "電気主任技術者",
+    "高圧電気",
+    "保安管理"
+  ],
+  "author": "ヨトリ電気管理技術者事務所",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
